@@ -1,4 +1,4 @@
-# Prepare Your Outward Installation For Modding
+## Prepare Your Outward Installation For Modding
 (This article covers how to install functionality, for adding music see here)
 
 1. Make sure you are on the [mono-branch](https://outward.fandom.com/wiki/Installing_Mods#Modding_Branch) of the game:
@@ -19,6 +19,7 @@ If you have Partiality Launcher installed (or did have it), you should backup yo
       5. Make sure the files look exactly like this: `Outward\BepInEx` (folder), `Outward\doorstop_config.ini` and `Outward\winhttp.dll`
       6. Run the game from your Game Launcher (not directly from `Outward.exe`), and make sure you see a file `Outward\BepInEx\LogOutput.log`, this means BepInEx was installed correctly.
 
+## Install CCM
 3. Download the latest [release](https://github.com/Ansible2/Outward-CCM-Project/releases)
 4. Extract the .7z file's contents to the main game directory (where the .exe is located) eg. for Steam: `steamapps\common\Outward`
 
