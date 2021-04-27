@@ -14,4 +14,4 @@ So for clarification, if I want a song to play while out adventuring in the coun
 
 ## NOTES:
 * CCM currently only supports `.ogg` audio files in order to keep file size down and stream the audio from the disk.
-* When playing in multiplayer, every player needs to have the music files located in **THE SAME** folders. This means the same filenames in the same folder. You DO NOT need to have the same `CCM Config.xml` as only the host's is used.
+* When playing in multiplayer and synchronized music is desired, every player that wants to be synched to the host _needs_ to have all the same filenames located in **THE SAME** folders that the host has. Otherwise, music will be looked up and not found at the proper file path and therefore will not play. You DO NOT need to have the same `CCM Config.xml` as only the host's is used. 
