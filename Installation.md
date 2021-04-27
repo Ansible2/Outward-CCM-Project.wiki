@@ -1,2 +1,30 @@
-### Functionality Install:
-(This section describes how to install get to the point of being able to add music see INSERT LINK HERE for how to add music)
+# Prepare Your Outward Installation For Modding
+
+1. Make sure you are on the [mono-branch](https://outward.fandom.com/wiki/Installing_Mods#Modding_Branch) of the game:
+    * On Steam: Right-click Outward in your Steam library, and choose: Properties > Betas > "default-mono - Public default branch (mono)", there is no access code.
+    * On GoG Galaxy: From the Outward screen (where the play button is), click on the Options button to the right of the play button. From there, go to Manage Installation > Configure... > Installation tab. Select the drop down and select default-mono. If you see the "radio buttons", make sure to click the radio button titled Version X.X.X:mono (where "X.X.X" is the highest version number you can see) to update to the correct version.
+    * On Epic Store: you are on mono by default and dont need to do anything.
+
+2. Install [BepInEx/Harmony](https://outward.fandom.com/wiki/Installing_Mods#BepInEx_.28Manual_installation.29):
+    * Please install [7Zip](https://www.7-zip.org/download.html) for Outward modding, and make sure you always use the "Extract Here" when installing BepInEx or mods, unless the mod instructions say not to.
+    * **Warning**: Do NOT install Partiality Launcher, or it will break BepInEx.
+If you have Partiality Launcher installed (or did have it), you should backup your Outward\SaveGames\ directory, delete the Outward folder, and do a complete re-install of Outward before you continue.
+    **How To Install**:
+      1. Make sure you are on the **mono-branch** of Outward (see above)
+      2. Download [BepInEx](https://github.com/BepInEx/BepInEx/releases/latest/) here. Make sure to download the **Unity Mono _x64.zip** version for Outward, and **not** the Unix or x86 versions.
+      3.
+      4.
+      5.
+      6.
+
+
+
+
+
+
+
+
+
+
+1. Download the latest [release](https://github.com/Ansible2/Outward-CCM-Project/releases)
+2. 
