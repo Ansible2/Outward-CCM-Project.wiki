@@ -1,5 +1,3 @@
-CCM currently only supports `.ogg` audio files in order to keep file size down and stream the audio from the disk.
-
 There are **two ways** to add music to CCM: Config-based and Folder-based.
 
 ### Folder-based
@@ -12,3 +10,8 @@ Folder-based is the simplest. You'll notice that after installation there are a 
 
 So for clarification, if I want a song to play while out adventuring in the country but only during the daytime, I could put in in the `Ambient Day Tracks` folder. If I want it to play day or night but still while only outside of town, I would place it in the `Ambient Tracks` folder.
 
+
+
+# NOTES:
+* CCM currently only supports `.ogg` audio files in order to keep file size down and stream the audio from the disk.
+* When playing in multiplayer, every player needs to have tracks configured **EXACTLY THE SAME**. This means the same filenames in the same folder. You DO NOT need to have the same `CCM Config.xml` as only the host's is used.
