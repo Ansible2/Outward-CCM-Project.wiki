@@ -22,6 +22,8 @@ Let's say I want a track (named `myMusic_1`) that will play during day, night, w
 3. Navigate to the `<tracks>` section. You'll find a couple of commented out example entries that you can copy and paste
 ```xml
 <tracks>
+
+
 <!-- 
   <track>
     <filename> myFilename.ogg </filename>
@@ -66,6 +68,7 @@ Let's say I want a track (named `myMusic_1`) that will play during day, night, w
     </track_types>
   </track>
 -->
+
 <!-- 
   <track>
     <filename> myFilename2.ogg </filename>
@@ -79,6 +82,7 @@ Let's say I want a track (named `myMusic_1`) that will play during day, night, w
     </track_types>
   </track>
 -->
+
    <track>
     <filename> myMusic_1.ogg </filename>
     <track_types>
@@ -88,6 +92,8 @@ Let's say I want a track (named `myMusic_1`) that will play during day, night, w
       <track_type> AmbientNight </track_type>
     </track_types>
   </track>
+
+
 </tracks>
 ```
 
