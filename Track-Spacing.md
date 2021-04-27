@@ -1,7 +1,5 @@
-There are a couple more config settings in CCM then just the config-based music.
-
-## Track Spacing
 Track spacing simply allows users to define a whitespace between tracks. This is done on a track type basis. This is what the default entries look like:
+
 ```xml
 <track_spacing>
 
