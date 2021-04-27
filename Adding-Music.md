@@ -101,7 +101,7 @@ That's all there is to config-based music; just save the file and profit. Now th
 
 
 ## NOTES:
-* Duplicates filenames will be thrown out and only the first entry found added to music lists.
-* Any music placed in the `Tracks` folder and NOT configed properly will be assumed to be allowed to play under all circumstances (e.g. combat, ambient, daytime, nighttime, etc.)
+* Duplicate filenames will be thrown out and only the first entry found added to music lists.
+* Any music placed in the `Tracks` folder and NOT configed properly will be assumed to be allowed to play under _all_ circumstances (e.g. combat, ambient, daytime, nighttime, etc.)
 * CCM currently only supports `.ogg` audio files in order to keep file size down and stream the audio from the disk.
 * When playing in multiplayer and synchronized music is desired, every player that wants to be synched to the host _needs_ to have all the same filenames located in **THE SAME** folders that the host has. Otherwise, music will be looked up and not found at the proper file path and therefore will not play. You DO NOT need to have the same `CCM Config.xml` as only the host's is used for track configurations.
