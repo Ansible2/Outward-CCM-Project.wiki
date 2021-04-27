@@ -83,7 +83,7 @@ Let's say I want a track (named `myMusic_1`) that will play during day, night, w
   </track>
 -->
 
-   <track>
+  <track>
     <filename> myMusic_1.ogg </filename>
     <track_types>
       <track_type> TownDay </track_type>
