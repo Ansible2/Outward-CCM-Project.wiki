@@ -23,4 +23,6 @@ If you have Partiality Launcher installed (or did have it), you should backup yo
 3. Download the latest [release](https://github.com/Ansible2/Outward-CCM-Project/releases)
 4. Extract the .7z file's contents to the main game directory (where the .exe is located) eg. for Steam: `steamapps\common\Outward`
 
-That's all there is to it. The plugin (.dll) file should be located in the BepInEx plugin folder `Outward\BepInEx\plugins`. Then you should have a the config .xml located in `Outward\Mods\CCM Project`.
+That's all there is to it. The plugin (.dll) file should be located in the BepInEx plugin folder `Outward\BepInEx\plugins`. Then you should have a the config .xml located in `Outward\Mods\CCM Project`. 
+
+Now you're ready to [add music](https://github.com/Ansible2/Outward-CCM-Project/wiki/Adding-Music).
