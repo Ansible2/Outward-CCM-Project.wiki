@@ -9,6 +9,7 @@
     * Please install [7Zip](https://www.7-zip.org/download.html) for Outward modding, and make sure you always use the "Extract Here" when installing BepInEx or mods, unless the mod instructions say not to.
     * **Warning**: Do NOT install Partiality Launcher, or it will break BepInEx.
 If you have Partiality Launcher installed (or did have it), you should backup your Outward\SaveGames\ directory, delete the Outward folder, and do a complete re-install of Outward before you continue.
+    
     **How To Install**:
       1. Make sure you are on the **mono-branch** of Outward (see above)
       2. Download [BepInEx](https://github.com/BepInEx/BepInEx/releases/latest/) here. Make sure to download the **Unity Mono _x64.zip** version for Outward, and **not** the Unix or x86 versions.
