@@ -17,8 +17,8 @@ You'll also notice that there is a `Tracks` folder located in the same directory
 Why would you config music? In rare cases, you may want to have a track that can play in multiple circumstances outside of what the folder-based version offers.
 
 Let's say I want a track (named `myMusic_1`) that will play during day, night, while in towns, but also while out of towns. However, I do not want it to play in combat or dungeons.
-1. Place the `.ogg` music file in the `Outward\Mods\CCM Project\Tracks` folder
-2. Open up the the CCM config file that is located in `Outward\Mods\CCM Project`. Any text editor will do (such as Notepad)
+1. I place the `myMusic_1.ogg` file in the `Outward\Mods\CCM Project\Tracks` folder.
+2. Open up the the CCM config file that is located in `Outward\Mods\CCM Project`. Any text editor will do (such as Notepad).
 3. Navigate to the `<tracks>` section. You'll find a couple of commented out example entries that you can copy and paste
 ```xml
 <tracks>
@@ -50,6 +50,49 @@ Let's say I want a track (named `myMusic_1`) that will play during day, night, w
 -->
 </tracks>
 ```
+4. Copying one of the examples, I remove the comment notations and change the filename.
+```xml
+<tracks>
+<!-- 
+  <track>
+    <filename> myFilename.ogg </filename>
+    <track_types>
+      <track_type> TownDay </track_type>
+      <track_type> TownNight </track_type>
+      <track_type> AmbientDay </track_type>
+      <track_type> AmbientNight </track_type>
+      <track_type> Dungeon </track_type>
+      <track_type> Combat </track_type>
+    </track_types>
+  </track>
+-->
+<!-- 
+  <track>
+    <filename> myFilename2.ogg </filename>
+    <track_types>
+      <track_type> TownDay </track_type>
+      <track_type> TownNight </track_type>
+      <track_type> AmbientDay </track_type>
+      <track_type> AmbientNight </track_type>
+      <track_type> Dungeon </track_type>
+      <track_type> Combat </track_type>
+    </track_types>
+  </track>
+-->
+   <track>
+    <filename> myMusic_1.ogg </filename>
+    <track_types>
+      <track_type> TownDay </track_type>
+      <track_type> TownNight </track_type>
+      <track_type> AmbientDay </track_type>
+      <track_type> AmbientNight </track_type>
+      <track_type> Dungeon </track_type>
+      <track_type> Combat </track_type>
+    </track_types>
+  </track>
+</tracks>
+```
+
 
 ## NOTES:
 * Duplicates filenames will be thrown out and only the first entry found added to music lists.
