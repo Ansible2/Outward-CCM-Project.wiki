@@ -12,11 +12,62 @@ Folder-based is the simplest. You'll notice that after installation there are a 
 So for clarification, if I want a song to play while out adventuring in the country but only during the daytime, I could put in in the `Ambient Day Tracks` folder. If I want it to play day or night but still while only outside of town, I would place it in the `Ambient Tracks` folder.
 
 ### Config-based
-You'll also be able to notice that there is a simple `Tracks` folder located in the same directory mentioned above. This is where music goes to be that you want to be configed. Why would you config music? In rare cases, you may want
+You'll also notice that there is a `Tracks` folder located in the same directory mentioned above. This is where music files go that you want to be configed. 
 
+Why would you config music? In rare cases, you may want to have a track that can play in multiple circumstances outside of what the folder-based version offers.
+
+Let's say I want a track that will play during day, night, while in towns, but also while out of towns. However, I do not want it to play in combat or dungeons.
+1. Place the `.ogg` music file in the `Outward\Mods\CCM Project\Tracks` folder
+2. Open up the the CCM config file that is located in `Outward\Mods\CCM Project`. Any text editor will do (such as Notepad)
+3. Navigate to the `<tracks>` section. You'll find a couple of commented out example entries that you can copy and paste
+```xml
+<tracks>
+    
+    <!--Vindsvept - Moments Respite--> 
+		<track>
+			<filename> Vindsvept - Moments Respite.ogg </filename>
+			<track_types>
+        <track_type> TownDay </track_type>
+        <track_type> AmbientDay </track_type>
+        <track_type> AmbientNight </track_type>
+        <track_type> TownNight </track_type>
+      </track_types>
+		</track>
+
+    <!--Vindsvept - The Journey Home-->
+    <track>
+      <filename> Vindsvept - The Journey Home.ogg </filename>
+      <track_types>
+        <track_type> TownDay </track_type>
+        <track_type> AmbientNight </track_type>
+      </track_types>
+    </track>
+
+    <!--Vindsvept - Unsung Heroes-->
+    <track>
+      <filename> Vindsvept - Unsung Heroes.ogg </filename>
+      <track_types>
+        <track_type> TownDay </track_type>
+        <track_type> AmbientNight </track_type>
+      </track_types>
+    </track>
+
+    <!--Vindsvept - Sombre-->
+    <track>
+      <filename> Vindsvept - Sombre.ogg </filename>
+      <track_types>
+        <track_type> TownDay </track_type>
+        <track_type> TownNight </track_type>
+        <track_type> AmbientDay </track_type>
+        <track_type> AmbientNight </track_type>
+      </track_types>
+    </track>
+
+  </tracks>
+```
 
 ## NOTES:
 * Duplicates filenames will be thrown out and only the first entry found added to music lists.
 * Any music placed in the `Tracks` folder and NOT configed properly will be assumed to be allowed to play under all circumstances (e.g. combat, ambient, daytime, nighttime, etc.)
 * CCM currently only supports `.ogg` audio files in order to keep file size down and stream the audio from the disk.
-* When playing in multiplayer and synchronized music is desired, every player that wants to be synched to the host _needs_ to have all the same filenames located in **THE SAME** folders that the host has. Otherwise, music will be looked up and not found at the proper file path and therefore will not play. You DO NOT need to have the same `CCM Config.xml` as only the host's is used. 
+* When playing in multiplayer and synchronized music is desired, every player that wants to be synched to the host _needs_ to have all the same filenames located in **THE SAME** folders that the host has. Otherwise, music will be looked up and not found at the proper file path and therefore will not play. You DO NOT need to have the same `CCM Config.xml` as only the host's is used for track configurations.
