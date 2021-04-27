@@ -12,6 +12,6 @@ By default CCM is set to automatically synch music across all players. However, 
 <syncOnline>OFF</syncOnline>
 ```
 
-# NOTES:
+## NOTES:
 * All clients **MUST** have the _same_ filenames in the _same_ folders as the host in order for music to properly play on clients when synchronized.
 * If the host adjusts their setting to `OFF` without clients doing so, it will cause music to not play for the clients. However, if a client adjusts their setting, it will not affect the host. Basically, if the host turns off online synch, everyone needs to.
