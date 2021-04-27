@@ -10,5 +10,5 @@ Folder-based is the simplest. You'll notice that after installation there are a 
 > * Town: Tracks that play when inside a town
 > * Dungeon: Tracks that play when inside a dungeon
 
-So for clarification if I want a song to play while out adventuring in the country but only during the daytime, I could put in in the `Ambient Day Tracks` folder. If I want it to play day or night but still while outside of town, I would place it in the `Ambient Tracks` folder.
+So for clarification, if I want a song to play while out adventuring in the country but only during the daytime, I could put in in the `Ambient Day Tracks` folder. If I want it to play day or night but still while outside of town, I would place it in the `Ambient Tracks` folder.
 
