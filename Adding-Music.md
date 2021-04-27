@@ -50,7 +50,7 @@ Let's say I want a track (named `myMusic_1`) that will play during day, night, w
 -->
 </tracks>
 ```
-4. Copying one of the examples, I remove the comment notations and change the filename.
+4. Copying one of the examples, I remove the comment notations, change the filename, and remove the dungeon and combat track type definitions
 ```xml
 <tracks>
 <!-- 
@@ -86,12 +86,12 @@ Let's say I want a track (named `myMusic_1`) that will play during day, night, w
       <track_type> TownNight </track_type>
       <track_type> AmbientDay </track_type>
       <track_type> AmbientNight </track_type>
-      <track_type> Dungeon </track_type>
-      <track_type> Combat </track_type>
     </track_types>
   </track>
 </tracks>
 ```
+
+That's all there is to config-based music; just save the file and profit. Now this track will play day and night while in or out of town.
 
 
 ## NOTES:
