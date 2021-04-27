@@ -1,11 +1,15 @@
-* Does this work in splitscreen?
+> * Does this work in splitscreen?
+
 Yes.
 
-* Does this work with mods that add more then two players to multiplayer?
+> * Does this work with mods that add more then two players to multiplayer?
+
 While untested, I'm very confident it should as it was written with and arbitrary number of players in mind.
 
-* How do I install this?
+> * How do I install this?
+
 https://github.com/Ansible2/Outward-CCM-Project/wiki/Installation
 
-* Wait, is there any music included?
+> * Wait, is there any music included?
+
 Not by default. Get my preconfigured music pack from various artists [here](https://drive.google.com/file/d/1jxuK_PALnHgsuqIEqjwvCEW8884MJgwU/view?usp=sharing)
