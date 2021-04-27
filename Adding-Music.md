@@ -22,48 +22,20 @@ Let's say I want a track that will play during day, night, while in towns, but a
 3. Navigate to the `<tracks>` section. You'll find a couple of commented out example entries that you can copy and paste
 ```xml
 <tracks>
-    
-    <!--Vindsvept - Moments Respite--> 
-		<track>
-			<filename> Vindsvept - Moments Respite.ogg </filename>
-			<track_types>
-        <track_type> TownDay </track_type>
-        <track_type> AmbientDay </track_type>
-        <track_type> AmbientNight </track_type>
-        <track_type> TownNight </track_type>
-      </track_types>
-		</track>
-
-    <!--Vindsvept - The Journey Home-->
-    <track>
-      <filename> Vindsvept - The Journey Home.ogg </filename>
-      <track_types>
-        <track_type> TownDay </track_type>
-        <track_type> AmbientNight </track_type>
-      </track_types>
-    </track>
-
-    <!--Vindsvept - Unsung Heroes-->
-    <track>
-      <filename> Vindsvept - Unsung Heroes.ogg </filename>
-      <track_types>
-        <track_type> TownDay </track_type>
-        <track_type> AmbientNight </track_type>
-      </track_types>
-    </track>
-
-    <!--Vindsvept - Sombre-->
-    <track>
-      <filename> Vindsvept - Sombre.ogg </filename>
-      <track_types>
-        <track_type> TownDay </track_type>
-        <track_type> TownNight </track_type>
-        <track_type> AmbientDay </track_type>
-        <track_type> AmbientNight </track_type>
-      </track_types>
-    </track>
-
-  </tracks>
+<!-- 
+  <track>
+    <filename> myFilename.ogg </filename>
+    <track_types>
+      <track_type> TownDay </track_type>
+      <track_type> TownNight </track_type>
+      <track_type> AmbientDay </track_type>
+      <track_type> AmbientNight </track_type>
+      <track_type> Dungeon </track_type>
+      <track_type> Combat </track_type>
+    </track_types>
+  </track>
+-->
+</tracks>
 ```
 
 ## NOTES:
