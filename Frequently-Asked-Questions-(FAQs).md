@@ -13,3 +13,6 @@ https://github.com/Ansible2/Outward-CCM-Project/wiki/Installation
 > * Wait, is there any music included?
 
 Not by default. Get my preconfigured music pack from various artists [here](https://drive.google.com/file/d/1jxuK_PALnHgsuqIEqjwvCEW8884MJgwU/view?usp=sharing)
+
+* How Do I Add My Own Music?
+> https://github.com/Ansible2/Outward-CCM-Project/wiki/Adding-Music
