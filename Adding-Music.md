@@ -100,6 +100,9 @@ Let's say I want a track (named `myMusic_1`) that will play during day, night, w
 That's all there is to config-based music; just save the file and profit. Now this track will play day and night while in or out of town.
 
 
+# How can I convert to .Ogg?
+The simplest method for this is to download the free audio editor [Audactiy](https://www.audacityteam.org/). Then just drag and drop the music you want to convert into the editor (make sure each piece of music has its own track line so you can batch convert them). Go to `File` -> `Export Multiple`, then just adjust the export format to `Ogg Vorbis Files`.
+
 ## NOTES:
 * Duplicate filenames will be thrown out and only the first entry found added to music lists.
 * Any music placed in the `Tracks` folder and NOT configed properly will be assumed to be allowed to play under _all_ circumstances (e.g. combat, ambient, daytime, nighttime, etc.)
