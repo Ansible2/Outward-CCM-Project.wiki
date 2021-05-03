@@ -19,5 +19,5 @@
 * Is there any music included in the release?
 > No. Get my preconfigured music pack from various Creative Commons artists [here](https://drive.google.com/file/d/1jxuK_PALnHgsuqIEqjwvCEW8884MJgwU/view?usp=sharing)
 
-* How Do I Add My Own Music? What if I want to convert my music to .ogg?
+* How do I add my own music? What if I want to convert my music to .ogg?
 > https://github.com/Ansible2/Outward-CCM-Project/wiki/Adding-Music
