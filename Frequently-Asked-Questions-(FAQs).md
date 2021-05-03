@@ -5,7 +5,7 @@
 > CCM (Creative Commons Music) is a system that allows users to add their own music to Outward and expands its music system slightly for multiplayer synchronization and multiple music tracks per scene. It was primarily made with the intention of replacing the current soundtrack with music from various artists that released music under a Creative Commons license.
 
 * Does this work with DLC areas?
-> Probably. I'm not sure what the naming scheme is for the (Unity) GameObjects that play the music in those new scenes is (or if there is new music). To some degree, CCM assumes certain patterns and/or checks for specific names when deciding what kind of music a scene requires. Test it out though.
+> Probably but **_likely not entirely_**. I'm not sure what the naming scheme is for the (Unity) GameObjects that play the music in those new scenes is (or if there is new music). To some degree, CCM assumes certain patterns and/or checks for specific names when deciding what kind of music a scene requires. Test it out though.
 
 * Does this work in splitscreen?
 > Yes.
