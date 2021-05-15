@@ -52,7 +52,7 @@ Let's say I want a track (named `myMusic_1`) that will play during day, night, w
 -->
 </tracks>
 ```
-4. Copying one of the examples, I remove the comment notations, change the filename, and remove the dungeon and combat track type definitions
+4. Copying one of the examples, I remove the XML comment notations (`<!--` & `-->`), change the filename property line, and remove the dungeon and combat track type definitions
 ```xml
 <tracks>
 <!-- 
