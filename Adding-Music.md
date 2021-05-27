@@ -1,7 +1,7 @@
 There are **two ways** to add music to CCM: Config-based and Folder-based. CCM only supports `.ogg` (see notes below)
 
 # Folder-based
-Folder-based is the simplest. You'll notice that after installation there are a number of folders included in the zip file that will now be under `Outward\Mods\CCM Project`. These folder simply denote what environments a track can play in. It's fairly self-explanatory:
+Folder-based is the simplest. You'll notice that after installation there are a number of folders included in the zip file that will now be under `Outward\Mods\CCM Project`. These folders simply denote what environments a track can play in. It's fairly self-explanatory:
 > * Ambient: Tracks that play generally outdoors when roaming the countryside
 > * Day: Tracks that play during daytime
 > * Night: Tracks that play during nightime
