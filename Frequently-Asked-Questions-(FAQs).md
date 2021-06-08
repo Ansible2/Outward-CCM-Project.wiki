@@ -11,7 +11,7 @@
 > Yes.
 
 * Does this work with mods that add more then two players to multiplayer?
-> While untested, I'm very confident it should as it was written with and arbitrary number of players in mind.
+> Yes.
 
 * How do I install this?
 > https://github.com/Ansible2/Outward-CCM-Project/wiki/Installation
