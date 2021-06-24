@@ -1,3 +1,7 @@
+### Default Music Pack
+CCM's default music pack can be found at this link https://drive.google.com/file/d/1zZwvbSoBhyZii-Zn3zz30aoBseuu1l4u/view?usp=sharing or on the Nexus downloads page. 
+
+## How To Add Music
 There are **two ways** to add music to CCM: Config-based and Folder-based. CCM only supports `.ogg` (see notes below)
 
 # Folder-based
