@@ -13,7 +13,7 @@ Folder-based is the simplest. You'll notice that after installation there are a 
 > * Dungeon: Tracks that play when inside a dungeon
 > * Combat: Tracks that play during combat
 
-So for clarification, if I want a song to play while out adventuring in the country but only during the daytime, I would place it in the `Ambient Day Tracks` folder. If I want it to play day or night but still only while outside of towns in the open world, I would place it in the `Ambient Tracks` folder.
+So for clarification, if I want a song to play while out adventuring in the country but only during the daytime, I would place it in the `Ambient Day Tracks` folder. If I want it to play day or night but still only while outside of towns in the open world, I would place it in the `Ambient Tracks` folder. Lastly, if I wanted a track to play during the daytime (while inside a town or outside roaming) I would put it in the `Day Tracks` folder.
 
 # Config-based
 You'll also notice that there is a `Tracks` folder located in the same directory mentioned above. This is where music files go that you want to be configed. 
